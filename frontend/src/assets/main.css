@@ -1,0 +1,42 @@
+/* 重置默认样式 
+  解决了登录页无法全屏、页面有白边、内容被限制宽度的问题
+*/
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  position: relative;
+  font-weight: normal;
+}
+
+/* 确保 html, body 和 #app 都能撑满屏幕 */
+html,
+body,
+#app {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu,
+    Cantarell, 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  font-size: 15px;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 去除链接下划线 */
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: 0.4s;
+}
+
+/* 移除 Vue 默认的 #app 宽度限制 (关键) */
+#app {
+  max-width: none;
+  display: block;
+}
